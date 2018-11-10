@@ -17,7 +17,7 @@ Project metrics:
 
 ## h2. Process Documentation 
 * The product development process in use is documented [here](https://github.com/JamesCupit/fuzzy-garbanzo/wiki/Process-Documentation) 
-* The iterative development plan is here.
+* The iterative development plan is located 
 
 
 ## h2. Key documents
