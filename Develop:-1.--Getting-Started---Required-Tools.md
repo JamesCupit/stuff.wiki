@@ -2,10 +2,9 @@
 
 --EXAMPLE--
 ## Github
-Platform: Web access + PC shell extension (TortoiseGIT)
-Installation: git + Tortoise Git on PC
-Account Information: <user-name>, <password> 
-Licensing / costs:     
+* Platform: Web access + PC shell extension (TortoiseGIT)
+* Installation: git + Tortoise Git on PC
+* Account Information: <user-name>, <password> 
 
 ## TOOL 
 Platform:
