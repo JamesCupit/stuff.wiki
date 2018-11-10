@@ -6,7 +6,7 @@ This application is designed to...
 Project Stage:  Alpha #1
 Iteration:   
 Next Milestone:  
-Technological Maturity Level: 
+Maturity Level: <Alpha, Beta, Product Maintenance, Phase Out, Legacy>
 
 Project metrics: 
 * user stories implemented: X
