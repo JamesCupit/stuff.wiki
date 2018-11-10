@@ -4,11 +4,12 @@ Code should be pulled from the following repositories and branches:
 * Repository/development - to path  C:\workdir\...
 * Repository/development - to path  C:\workdir\...
 
-# Committing code back
-* 
-*
+# Commit code when..
+<some details here> 
 
-# Releasing Code
+# Create Pull Requests on <branch> when.. 
+<some details here> 
 
-The master version should be updated 
+# Release versions of code by..
+<some details here> 
 
