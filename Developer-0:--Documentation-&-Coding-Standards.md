@@ -1,5 +1,6 @@
 # Document "Just Enough" 
 * Lots of time can wasted writing documents no-one reads. This is often because developers lack awareness of what others need and resort to writing the code out again in a different language - using (eg.) English to describe (eg.) C++.  
+* Moreover that documentation often goes out of date and becomes misleading so write as little as possible (but that does not mean none!).
 
 * Code should be as self-documenting as possible, with
 ** full meaningful names for directories, files, classes, methods and variables without abbreviation. 
@@ -7,19 +8,18 @@
 ** nice formatting
 ** short files and method lengths that nicely formatted and readable on one page
 
-* Over commenting is detrimental but some comments are useful, however, to remind how tricky things are done. Use discretion.
+* Over-commenting is detrimental. Some comments are useful, however, to remind how tricky things are done. Use discretion.
 
-* Document APIs not internals
+# Document Procedures Not Internal Processes
+* developers are adept as working out how code works so documenting internal sequences with diagrams are often a waste of time
+* developers are not so good at remembering external procedures - how to drive a toolset touched 3 years ago, 
 
-** Interface methods should always be commented with pre- and post-conditions on their input an outputs. For example:
+# Document and code APIs (automatically)
+API documentation (eg. JSON RPC calls, XML) is always worth the price of admission as if it stops you having to look at internal code.  Better still, if you use a description language such as XML or JSON schema you can generate the documentation and the code for free!
 
-`// pre: i must have been obtained through a call to renderer:load_image(), data must not be an empty list`
-`// post: the image's buffer is left unmodified`
-`// returns: the size of the image rendered with the field data supplied. If data for a field is not supplied, the field is rendered with its default value`
-`size renderer::measure_in_himetric(image::handle i, list<field_data>* values)`
+# Provide Links not Descriptions
+* the most useful documents provide links to where the code is not what the code is 
 
-
-* Provide Links not Descriptions
  
 
 
