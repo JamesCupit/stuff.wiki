@@ -1,5 +1,5 @@
 # Document "Just Enough" 
-* Lots of time can wasted writing documents no-one reads. This is often because developers lack awareness of what others need and resort to writing the code out again in a different language - using (eg.) English to describe (eg.) C++.  
+* Lots of time can wasted writing documents no-one reads. This is often because developers lack awareness of what their audience wants and resort to writing the code out again in a different language - using (eg.) English to describe (eg.) C++.  
 * Moreover that documentation often goes out of date and becomes misleading so write as little as possible (but that does not mean none!).
 
 * Code should be as self-documenting as possible, with
