@@ -7,6 +7,7 @@ For example:
 the following comment:
 
 `// increase the final paycheck by the annual bonus`
+
    `final_paycheck += annual_bonus;`
 
 is a complete waste of time
