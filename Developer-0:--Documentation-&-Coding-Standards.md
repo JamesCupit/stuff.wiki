@@ -18,11 +18,27 @@
 API documentation (eg. JSON RPC calls, XML) is always worth the price of admission as if it stops you having to look at internal code.  Better still, if you use a description language such as XML or JSON schema you can generate the documentation and the code for free!
 
 # Provide Links not Descriptions
-* Items often describe themselves.  Why draw a relational database model when you can open it in SqlServer?
-* the most useful documents often provide links to _where_ the items are is not _what_ they are
+* Items often describe themselves.  Why draw a relational database model when you can open it in Visual Studio?
+* the most useful documents often provide links to _where_ the items are is not _what_ they are.  
+
+# Document what isn't coded, not what is
+* Developers are good at working what code does.  They are less good at remembering detail concerning 
+** what tools it uses
+** what 3rd party resources it depends on
+** how to build it
+** how to sell it to customers
+** common faults, their symptoms and how to cure them
+
+# Document structure not detail
+* No product is without architecture but too much architectural documentation gets in the way 
+-- you really want to maintain a class hierarchy diagram every time you add a new class?
+* High-level documentation is, however, value for
+** gaining a quick understanding of the system
+** analysing dependencies and fragility (systems break at interfaces, components seldom break) 
+** potential re-use at a later date
 
 
- 
 
 
-* use 
+
+
