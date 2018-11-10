@@ -15,6 +15,9 @@ Gate Requirements to transition to Stage 2:
 * a demonstrable product that meets the minimum viable product requirements 
 * a demonstrable process that meets the demands of iterating the product towards its maximum market value
 * an exhausted minimum viable product backlog.
+* a risk register of items containing an acceptable, agreed level of risk
+
+A project may leave stage 2 with a product with deficits: lacking all features, containing some bugs, carrying some risk.  The gate-keepers must ensure these deficits are sufficiently low with known, low-impact corrective actions in place.
 
 ## Stage 2:  Product Introduction & Revision
 Within this stage, the successive versions of the product are released to the market.  Within Stage 2, the minimal viable product definition should be dynamic and driven by both external and internal feedback.  The aim is to improve both
