@@ -1,12 +1,12 @@
 # Required Software Development Tool Set 
 
 --EXAMPLE--
-## Github
+### Github
 * Platform: Web access + PC shell extension (TortoiseGIT)
 * Installation: git + Tortoise Git on PC
 * Account Information: <user-name>, <password> 
 
-## TOOL 
+### TOOL 
 Platform:
 Installation: 
 Licensing:  free
