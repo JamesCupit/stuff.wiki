@@ -18,7 +18,9 @@
 API documentation (eg. JSON RPC calls, XML) is always worth the price of admission as if it stops you having to look at internal code.  Better still, if you use a description language such as XML or JSON schema you can generate the documentation and the code for free!
 
 # Provide Links not Descriptions
-* the most useful documents provide links to where the code is not what the code is 
+* Items often describe themselves.  Why draw a relational database model when you can open it in SqlServer?
+* the most useful documents often provide links to _where_ the items are is not _what_ they are
+
 
  
 
