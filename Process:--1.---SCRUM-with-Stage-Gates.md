@@ -1,5 +1,5 @@
 # Stages and Gates
-Development follows the SCRUM development methodology to develop product maturity through a number of stage gates based on market readiness.  While the project may be cancelled at any point, each gate represents a significant investment point where the capital needed to sustain the product over its next phase is either released or withdrawn.
+Development follows the SCRUM methodology to build product maturity through a number of stage gates based on market readiness.  While the project may be cancelled at any point, each gate represents a significant investment point where the capital needed to sustain the product over its next phase is either released or withdrawn.
 
 Development within each stage aims to resolve items organised into a product backlog.   Items may be features to implement (user stories), defects to address (bugs) or efficiency improvements (team tasks).   
 
