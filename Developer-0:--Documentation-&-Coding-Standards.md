@@ -33,6 +33,7 @@ API documentation (eg. JSON RPC calls, XML) is always worth the price of admissi
 * No product is without architecture but too much architectural documentation gets in the way 
 -- you really want to maintain a class hierarchy diagram every time you add a new class?
 * High-level documentation is, however, value for
+
 ** gaining a quick understanding of the system
 ** analysing dependencies and fragility (systems break at interfaces, components seldom break) 
 ** potential re-use at a later date
