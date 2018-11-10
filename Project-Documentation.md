@@ -1,4 +1,4 @@
-# Welcome to the InterviewMe wiki!
+# Welcome to the < > wiki!
 
 ## Application Overview
 
